@@ -2,7 +2,7 @@
 # Defined by PEP 518:
 requires = [
     # for version management
-    "setuptools>=46", "setuptools_scm[toml]>=6.2"
+    "setuptools>=77", "setuptools_scm[toml]>=6.2"
 ]
 build-backend = "setuptools.build_meta"
 
@@ -25,7 +25,7 @@ classifiers = [
     'Topic :: Scientific/Engineering :: Visualization',
     'Intended Audience :: Science/Research',
 ]
-license = {text = "GNU Affero General Public License v3 or later (AGPLv3+)"}
+license = "AGPL-3.0-or-later"
 dependencies = [
     "appdirs",
     "ckan>=2.11.3, <3",
