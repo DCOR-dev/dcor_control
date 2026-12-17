@@ -1,5 +1,8 @@
 1.17.7
  - tests: use Redis 7 in CI (CKAN 2.12 requires Redis >= 6)
+ - setup: specify the license as SPDX expression (license tables in
+   `pyproject.toml` are deprecated)
+ - setup: remove patterns that do not match any files from `MANIFEST.in`
 1.17.6
  - update compatible versions list
 1.17.5
